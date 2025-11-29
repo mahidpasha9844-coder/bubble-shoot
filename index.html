@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Outbreak: Survivor</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hud">
+      <div class="hud__block">
+        <p class="hud__label">Score</p>
+        <p class="hud__value" id="score">0000</p>
+      </div>
+      <div class="hud__block">
+        <p class="hud__label">Wave</p>
+        <p class="hud__value" id="wave">1</p>
+      </div>
+      <div class="hud__block">
+        <p class="hud__label">Health</p>
+        <div class="lives" id="lives"></div>
+      </div>
+      <button class="btn" id="resetBtn">Restart</button>
+    </header>
+
+    <main class="game-shell">
+      <canvas id="game" width="960" height="540" aria-label="Zombie arena">
+        Your browser needs canvas support to play.
+      </canvas>
+
+      <section class="panel">
+        <h1>Outbreak: Survivor</h1>
+        <p>
+          Hold the line as waves of zombies pour into the arena. Move with
+          <strong>WASD / Arrow keys</strong>, aim with your mouse, and click to
+          fire. Survive as long as possible—the horde never sleeps.
+        </p>
+        <ul>
+          <li>Zombies get faster each wave</li>
+          <li>Collect supply drops for instant heals</li>
+          <li>Restart any time with the button or when you fall</li>
+        </ul>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <template id="supplyTemplate">
+      <span>Supply drop! +1 HP</span>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
